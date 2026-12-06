@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Positively Paul Productions</title>
+  <meta name="description" content="Apps by Positively Paul Productions, including Global Solar Clock.">
+  <link rel="icon" href="global-solar-clock.png">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fdfaf3;
+      --card: #ffffffcc;
+      --fg: #1f1b16;
+      --muted: #574f45;
+      --accent: #c46a00;
+      --line: #e7ddcb;
+      --sky-top: #4a90d9;
+      --sky-horizon: #f5c48f;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #17150f;
+        --card: #221f17cc;
+        --fg: #f1ece2;
+        --muted: #c4bbac;
+        --accent: #f0a640;
+        --line: #3a342a;
+        --sky-top: #0b1026;
+        --sky-horizon: #46415f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    a { color: var(--accent); }
+    .sky {
+      position: relative;
+      overflow: hidden;
+      padding: 72px 16px 56px;
+      background:
+        radial-gradient(circle at 78% 92%, rgb(255 214 140 / 0.55) 0, transparent 38%),
+        linear-gradient(to bottom, var(--sky-top), var(--sky-horizon));
+      color: #fff;
+      text-align: center;
+    }
+    .sky h1 {
+      margin: 0;
+      font-size: clamp(30px, 7vw, 48px);
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      text-shadow: 0 1px 12px rgb(0 0 0 / 0.25);
+    }
+    .sky p {
+      margin: 10px auto 0;
+      max-width: 34em;
+      font-size: 18px;
+      opacity: 0.95;
+      text-shadow: 0 1px 8px rgb(0 0 0 / 0.25);
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+    h2 {
+      margin: 0 0 16px;
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .app {
+      display: grid;
+      grid-template-columns: 96px 1fr;
+      gap: 20px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+    }
+    .app img { width: 96px; height: 96px; border-radius: 22px; }
+    .app h3 { margin: 0; font-size: 22px; }
+    .app p { margin: 6px 0 12px; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; }
+    .soon { color: var(--muted); }
+    section + section { margin-top: 40px; }
+    footer {
+      max-width: 760px; margin: 0 auto; padding: 24px 16px 40px;
+      border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 14px;
+    }
+    @media (max-width: 480px) {
+      .app { grid-template-columns: 1fr; }
+      .app img { width: 72px; height: 72px; border-radius: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="sky">
+    <h1>Positively Paul Productions</h1>
+    <p>Small, friendly apps that are a pleasure to use.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="apps">
+      <h2 id="apps">Apps</h2>
+      <article class="app">
+        <img src="global-solar-clock.png" alt="Global Solar Clock icon">
+        <div>
+          <h3>Global Solar Clock</h3>
+          <p>A clock that tells time by the sun: sunrise is always 6:00 and
+            sunset 18:00, anywhere on Earth. With the moon's phase, the next
+            tide, the weather, 24-hour tide and weather charts, weather alerts
+            and a home screen widget.</p>
+          <ul class="links">
+            <li><span class="soon">Android: coming soon to Google Play</span></li>
+            <li><a href="https://dataoutlaw98.github.io/solar-clock/">Chrome extension</a></li>
+            <li><a href="https://dataoutlaw98.github.io/solar-clock/privacy.html">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact">Contact</h2>
+      <p>Questions, ideas or problems with an app? Email
+        <a href="mailto:dataoutlaw98@gmail.com">dataoutlaw98@gmail.com</a>.</p>
+      <p>Each app has its own privacy policy, linked with the app above.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 Positively Paul Productions</footer>
+</body>
+</html>
